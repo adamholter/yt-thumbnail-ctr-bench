@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yt-thumbnail-ctr-bench"
+version = "0.1.0"
+description = "Benchmark vision models on YouTube thumbnail CTR ranking."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "Adam Holter" }
+]
+dependencies = [
+  "pandas",
+  "numpy",
+  "scipy",
+  "pillow",
+  "requests",
+  "pydantic",
+  "tenacity",
+  "tqdm",
+  "python-dotenv",
+  "jinja2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+yt-thumbnail-ctr-bench = "yt_thumb_bench.cli:main"
+
+[tool.setuptools]
+packages = ["yt_thumb_bench"]

@@ -1,0 +1,11 @@
+pandas
+numpy
+scipy
+pillow
+requests
+pydantic
+tenacity
+tqdm
+python-dotenv
+jinja2
+pytest

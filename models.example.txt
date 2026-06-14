@@ -1,0 +1,6 @@
+# One OpenRouter model slug per line.
+# Blank lines and comments are ignored.
+
+openai/gpt-4o
+google/gemini-2.5-pro
+anthropic/claude-3.5-sonnet
